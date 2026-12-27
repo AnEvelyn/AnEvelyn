@@ -66,7 +66,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnEvelyn&custom_title=Evelyn%27s%20Contribution%20Graph&bg_color=0d1117&color=ff3b5c&line=e11d48&point=ffffff&area=true&hide_border=true" alt="Evelyn's Contribution Graph" />
 </p>
 
-<sub>As linguagens consideram só repositórios públicos e não medem nível de habilidade.</sub>
 
 </details>
 
