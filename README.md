@@ -69,16 +69,8 @@
 
 </details>
 
-## 🚧 Projects
-
-_Em construção: estou organizando meus repositórios e vou colocar os projetos aqui._
-
-<!-- Quando tiver projetos, use uma lista assim:
-- [nome-do-repo](https://github.com/AnEvelyn/nome-do-repo): uma frase dizendo o que é
--->
-
 ## 📫 Let's Connect
 
-<a href="https://www.linkedin.com/in/%C3%A2ngela-evelyn-santos-assun%C3%A7%C3%A3o-233099365/">
-  <img src="https://img.shields.io/badge/LinkedIn-Ângela_Evelyn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-</a>
+<a href="https://www.linkedin.com/in/%C3%A2ngela-evelyn-santos-assun%C3%A7%C3%A3o-233099365/"><img src="https://img.shields.io/badge/LinkedIn-Ângela_Evelyn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://busca-cv-lattes.cnpq.br/curriculo/3290664845690653"><img src="https://img.shields.io/badge/Lattes-Currículo-1F4E79?style=for-the-badge" alt="Lattes" /></a>
+<a href="mailto:angelaevelyn85@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
