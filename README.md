@@ -8,8 +8,8 @@
 
 - 🎓 Ciência da Computação na **UFPI** (5º período, 2027.1)
 - 🔬 Iniciação científica voluntária no projeto **ROVER**, estudando ambientes de simulação para robótica educacional
-- 📚 Concluindo o curso de Desenvolvimento Back-end do **Trilhas Inova**
-- 🐧 Aprendendo Linux (uso Arch), Git/GitHub e sistemas operacionais
+- 📚 Concluindo o curso de Desenvolvimento Back-end do **Trilhas Inova Maranhão**
+- 🐧 Aprendendo Linux (uso Arch)
 - 🤖 Curiosa por robótica, processamento de imagens e hardware
 
 </td>
