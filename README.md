@@ -6,12 +6,11 @@
 <tr>
 <td valign="top">
 
-- 🎓 Ciência da Computação na **UFPI** (5º período em 2027)
+- 🎓 Ciência da Computação na **UFPI** (5º período)
 - 🔬 Iniciação científica voluntária no projeto **ROVER**, estudando ambientes de simulação para robótica educacional
 - 📚 Concluindo o curso de Desenvolvimento Back-end do **Trilhas Inova**
 - 🐧 Aprendendo Linux (uso Arch), Git/GitHub e sistemas operacionais
 - 🤖 Curiosa por robótica, processamento de imagens e hardware
-- 🎮 Fato curioso: gosto de jogar e de personalizar o meu Linux
 
 </td>
 <td valign="top" width="270">
